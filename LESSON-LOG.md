@@ -221,14 +221,17 @@ Packet built 2026-10-16 (47 pages), same pipeline as Weeks 6–7 (`/workspace/pd
 
 Updated 2026-10-26: Outbox note `2026-10-26 Week 8 Plan.md` status: ready at 8:30 AM CT; nala sends today (Mon Oct 26) at 8:39 AM CT. Taught Wed Oct 28 – Sat Oct 31.
 Updated 2026-11-02 (morning): Sent by nala Mon Oct 26 8:50 AM CT (Outbox status: sent). Was logged COMPLETED Oct 28–31 by default — **withdrawn**.
-Updated 2026-11-02 11 PM CT: **Oct 28–31 SKIPPED** (Tb) — Week 8 was not taught that week; no completion. **Teaching Wed Nov 4 – Sat Nov 7.** PDF rebuilt with Nov 4–7 day pages (content unchanged, 47 pages). Restart note `Outbox/2026-11-03 Week 8 Restart.md` is status: draft (Tb approves before it goes to Hallie).
+Updated 2026-11-02 11 PM CT: **Oct 28–31 SKIPPED** (Tb) — Week 8 was not taught that week; no completion. Teaching moved to Wed Nov 4 – Sat Nov 7. PDF rebuilt with Nov 4–7 day pages (content unchanged, 47 pages).
+Updated 2026-11-03 12:24 AM CT: Restart note `Outbox/2026-11-03 Week 8 Restart.md` **SENT** by nala (message id 5448529; Tb approved 12:21 AM CT).
+Updated 2026-11-09: **COMPLETED Wed Nov 4 – Sat Nov 7.** All planned lessons counted done; no skips reported by Hallie (Friday Homeschool Weekly Update sent 7:26 AM CT Nov 9 by nala, msg 7626350, asked for skips; none logged).
 
 ## Week 9 · Wed 11 Nov – Sat 14 Nov 2026 (was Nov 4–7)
 AO Y2 Term 1 Week 9. PDF: `weeks/week-09/Week9-Form-IB.pdf`
 
 Packet built 2026-10-19 (48 pages), same pipeline as Weeks 6–8 (`/workspace/pd-texts/build_week9.py` → `week9.html` → headless Chrome PDF), with the contents page of printed readings (named edition, edition pages, packet pages). Send planned Mon Nov 2 through the Outbox (Wren writes the note by 8:00 AM CT; nala sends at 8:39 AM CT), with the October check-up attached.
 Updated 2026-11-02: Outbox note `2026-11-02 Week 9 Plan.md` status: ready (8:20 AM CT check); nala sends today (Mon Nov 2) at 8:39 AM CT with the October check-up. Teaching Wed Nov 4 – Sat Nov 7.
-Updated 2026-11-02 11 PM CT: calendar slid (Week 8 skipped). **Teaching Wed Nov 11 – Sat Nov 14; ships Mon Nov 9.** PDF rebuilt with Nov 11–14 day pages (content unchanged, 48 pages). The Outbox note was still `status: ready` (not sent; no Week 9 email in nala's sent mail), so it was set to `status: draft` (held) to keep it from going out with the old Nov 4–7 dates; reword for Nov 11–14 before Nov 9.
+Updated 2026-11-02 11 PM CT: calendar slid (Week 8 skipped). Teaching Wed Nov 11 – Sat Nov 14; ships Mon Nov 9. PDF rebuilt with Nov 11–14 day pages (content unchanged, 48 pages). The 11/02 Outbox note was held (draft/superseded).
+Updated 2026-11-09: **Shipped ready** — Outbox `2026-11-09 Week 9 Plan.md` status: ready (nala sends 8:39 AM CT) with the October check-up.
 
 - Bible: Exodus 19 (Wed); Exodus 20 (Thu); Luke 21:20–38 (Sat) — ESV by reference only (physical Bible; never print verse text). Fri lighter (hymn).
 - Copywork: Bread and Cherries (de la Mare) — “Cherries, ripe cherries!” The old woman cried,
@@ -299,13 +302,14 @@ Packet built 2026-11-02 (50 pages), same pipeline as Weeks 6–10 (`/workspace/p
 - Poetry: de la Mare “The Little Bird” (Peacock Pie, Constable 1924 p. 18). Skipped “Hapless” (odd superstition poem)
 - Shelf weave: Ray’s Lessons 33–36; Harvey’s twice (Thu + Sat); Grimm one tale by title (The Fisherman and His Wife; alternates The Star-Money / Sweet Porridge); McGuffey nearby for Tracy; Awana Wed+Thu after Bible
 - Hymn / folk / picture / composer: I Bind Unto Myself Today (st. 1–2); Bold Grenadier (clearer AO-linked sing-along, youtu.be/9U631tf08sM); Rockwell Saying Grace (1951); Bernstein On the Waterfront Symphonic Suite (1954). Shelf page offers AO’s November picks (hymn “When Morning Gilds the Skies,” folk “The Rising of the Moon”) as an optional switch
-- Nature: Lost Pines late November — peak fall color (sweetgum, red oaks, sumac), robins and cedar waxwings on yaupon and possumhaw, sandhill cranes, possible first frost, squirrels caching acorns, beaver sign along the Colorado
-- Handicraft: Thanksgiving place cards (gather leaves/acorn caps Wed, make Fri)
+- Nature: Lost Pines early December — late fall color (sweetgum, red oaks, sumac), robins and cedar waxwings on yaupon and possumhaw, sandhill cranes, possible frost, squirrels caching acorns, beaver sign along the Colorado
+- Handicraft: Advent/thank-you cards (gather leaves/acorn caps Wed, make Fri)
 - Preschool corner page for Tracy (informal only)
 - No Cooper chapter assignment; CM tips page instead
 - Buy-ahead: nothing for Weeks 12–14; Joan of Arc later (~Week 22–25); Seabird owned (~Week 19)
 - Skip: Parables from Nature; Wind in the Willows (finished)
-- Updated 2026-11-02 11 PM CT: calendar slid (Week 8 skipped). **Teaching Wed Dec 2 – Sat Dec 5 (after Thanksgiving week off); ships Mon Nov 30.** PDF rebuilt with Dec 2–5 day pages (content unchanged, 50 pages); its calendar lines now say Thanksgiving week was off and Week 12 = Dec 9–12. Seasonal pieces (late-November nature page, Thanksgiving place cards, Saying Grace “before Thanksgiving”) left as built — swap if Tb/Hallie want.
+- Updated 2026-11-02 11 PM CT: calendar slid (Week 8 skipped). **Teaching Wed Dec 2 – Sat Dec 5 (after Thanksgiving week off); ships Mon Nov 30.** PDF rebuilt with Dec 2–5 day pages (content unchanged, 50 pages); its calendar lines now say Thanksgiving week was off and Week 12 = Dec 9–12.
+Updated 2026-11-09: Seasonal wording reworked for early December (Advent/thank-you cards; Saying Grace reframed as looking back on gratitude; early-December Lost Pines). Page count kept at 50; content otherwise unchanged.
 - For Week 12 planning: AO’s Optional Exam Week follows Week 12 (see calendar note). AO Term 2 puts Wind in the Willows in the literature slot (finished), so Term 2 needs a replacement literature read — ask Tb/Hallie.
 
 ## Monthly check-up · October 2026 (Weeks 5–8) · Astoria
