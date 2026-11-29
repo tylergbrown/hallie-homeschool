@@ -232,6 +232,7 @@ Packet built 2026-10-19 (48 pages), same pipeline as Weeks 6–8 (`/workspace/pd
 Updated 2026-11-02: Outbox note `2026-11-02 Week 9 Plan.md` status: ready (8:20 AM CT check); nala sends today (Mon Nov 2) at 8:39 AM CT with the October check-up. Teaching Wed Nov 4 – Sat Nov 7.
 Updated 2026-11-02 11 PM CT: calendar slid (Week 8 skipped). Teaching Wed Nov 11 – Sat Nov 14; ships Mon Nov 9. PDF rebuilt with Nov 11–14 day pages (content unchanged, 48 pages). The 11/02 Outbox note was held (draft/superseded).
 Updated 2026-11-09: **Shipped ready** — Outbox `2026-11-09 Week 9 Plan.md` status: ready (nala sends 8:39 AM CT) with the October check-up.
+Updated 2026-11-28: **COMPLETED Wed Nov 11 – Sat Nov 14.** Sent Mon Nov 9 by nala (msg 7871779). All planned lessons counted done; no skips reported by Hallie.
 
 - Bible: Exodus 19 (Wed); Exodus 20 (Thu); Luke 21:20–38 (Sat) — ESV by reference only (physical Bible; never print verse text). Fri lighter (hymn).
 - Copywork: Bread and Cherries (de la Mare) — “Cherries, ripe cherries!” The old woman cried,
@@ -272,7 +273,7 @@ Packet built 2026-10-26 (46 pages), same pipeline as Weeks 6–9 (`/workspace/pd
 - Shakespeare: none
 - Poetry: de la Mare “Old Shellover” (Peacock Pie, Constable 1924 p. 16)
 - Shelf weave: Ray’s Lessons 29–32; Harvey’s twice (Thu + Sat); Grimm one tale by title (Mother Holle; alternates The Fisherman and His Wife / The Star-Money); McGuffey nearby for Tracy; Awana Wed+Thu after Bible
-- Hymn / folk / picture / composer: I Bind Unto Myself Today (st. 1–2); Bold Grenadier (clearer AO-linked sing-along, youtu.be/9U631tf08sM); Rockwell Shuffleton’s Barber Shop (1950); Bernstein Serenade (after Plato’s Symposium)
+- Hymn / folk / picture / composer: *When Morning Gilds the Skies* (hymn) and *The Rising of the Moon* (folk song) — new default from this week (Tb, 11/11); public-domain words and AO sing-along links printed; Rockwell Shuffleton’s Barber Shop (1950); Bernstein Serenade (after Plato’s Symposium)
 - Nature: Lost Pines mid-November — cool fronts, sandhill cranes, kinglets and yellow-rumped warblers, yaupon and possumhaw berries, flameleaf sumac, sweetgum leaves and gumballs, snails after damp nights
 - Handicraft: pressed-leaf placemats for the Thanksgiving table (collect Wed, make Fri)
 - Preschool corner page for Tracy (informal only)
@@ -282,11 +283,12 @@ Packet built 2026-10-26 (46 pages), same pipeline as Weeks 6–9 (`/workspace/pd
 - Updated 2026-11-02: Week 10 PDF rebuilt (still 46 pages, same page map) so its shelf page and preview no longer ask Hallie the Thanksgiving question; they state the decision instead.
 - Thanksgiving DECIDED (Tb, 2026-10-26): no school Thanksgiving week (Nov 25–28). Week 11 = Nov 18–21 (ships Nov 16); Week 12 = Dec 2–5 (ships Nov 30). See the calendar note at the top.
 - Updated 2026-11-02 11 PM CT: calendar slid (Week 8 skipped). **Teaching Wed Nov 18 – Sat Nov 21; ships Mon Nov 16.** PDF rebuilt with Nov 18–21 day pages (content unchanged, 46 pages); its calendar lines now read Thanksgiving week (Nov 25–28) off, Week 11 = Dec 2–5, Week 12 = Dec 9–12.
+Updated 2026-11-28: **COMPLETED Wed Nov 18 – Sat Nov 21.** Shipped Mon Nov 16 by nala. All planned lessons counted done; no skips reported by Hallie. New hymn/folk song (*When Morning Gilds the Skies*, *The Rising of the Moon*) from this week; PDF is 48 pages.
 
 ## Week 11 · Wed 2 Dec – Sat 5 Dec 2026 (was Nov 18–21)
 AO Y2 Term 1 Week 11. PDF: `weeks/week-11/Week11-Form-IB.pdf`
 
-Packet built 2026-11-02 (50 pages), same pipeline as Weeks 6–10 (`/workspace/pd-texts/build_week11.py` → `week11.html` → headless Chrome PDF; build script, extract script, page finder and html also in `archive/week-11-2026-11-18/`), with the contents page of printed readings (named edition, edition pages, packet pages). Send planned Mon Nov 16 through the Outbox (Wren writes the note by 8:00 AM CT; nala sends at 8:39 AM CT). No school the following week (Thanksgiving, Nov 25–28).
+Packet built 2026-11-02 (rebuilt to 52 pages 2026-11-16, with the new hymn and folk song and Advent seasonal fixes), same pipeline as Weeks 6–10 (`/workspace/pd-texts/build_week11.py` → `week11.html` → headless Chrome PDF; build script, extract script, page finder and html also in `archive/week-11-2026-11-18/`), with the contents page of printed readings (named edition, edition pages, packet pages). Send planned Mon Nov 16 through the Outbox (Wren writes the note by 8:00 AM CT; nala sends at 8:39 AM CT). No school the following week (Thanksgiving, Nov 25–28).
 
 - Bible: Exodus 34 (Wed); Exodus 35:1–36:7 (Thu; 36:8–38 optional building lists); Luke 22:14–38 (Sat) — ESV by reference only (physical Bible; never print verse text). Fri lighter (hymn). Pre-read: Luke 22:14–20 (Lord’s Supper — talk about it the family’s own way)
 - Copywork: The Little Bird (de la Mare) — In from the dark ivy hopped a / Wee small bird: and that was Me.
@@ -301,7 +303,7 @@ Packet built 2026-11-02 (50 pages), same pipeline as Weeks 6–10 (`/workspace/p
 - Shakespeare: none
 - Poetry: de la Mare “The Little Bird” (Peacock Pie, Constable 1924 p. 18). Skipped “Hapless” (odd superstition poem)
 - Shelf weave: Ray’s Lessons 33–36; Harvey’s twice (Thu + Sat); Grimm one tale by title (The Fisherman and His Wife; alternates The Star-Money / Sweet Porridge); McGuffey nearby for Tracy; Awana Wed+Thu after Bible
-- Hymn / folk / picture / composer: I Bind Unto Myself Today (st. 1–2); Bold Grenadier (clearer AO-linked sing-along, youtu.be/9U631tf08sM); Rockwell Saying Grace (1951); Bernstein On the Waterfront Symphonic Suite (1954). Shelf page offers AO’s November picks (hymn “When Morning Gilds the Skies,” folk “The Rising of the Moon”) as an optional switch
+- Hymn / folk / picture / composer: *When Morning Gilds the Skies* and *The Rising of the Moon* (carry over from W10; words printed); Rockwell Saying Grace (1951); Bernstein On the Waterfront Symphonic Suite (1954)
 - Nature: Lost Pines early December — late fall color (sweetgum, red oaks, sumac), robins and cedar waxwings on yaupon and possumhaw, sandhill cranes, possible frost, squirrels caching acorns, beaver sign along the Colorado
 - Handicraft: Advent/thank-you cards (gather leaves/acorn caps Wed, make Fri)
 - Preschool corner page for Tracy (informal only)
@@ -311,6 +313,27 @@ Packet built 2026-11-02 (50 pages), same pipeline as Weeks 6–10 (`/workspace/p
 - Updated 2026-11-02 11 PM CT: calendar slid (Week 8 skipped). **Teaching Wed Dec 2 – Sat Dec 5 (after Thanksgiving week off); ships Mon Nov 30.** PDF rebuilt with Dec 2–5 day pages (content unchanged, 50 pages); its calendar lines now say Thanksgiving week was off and Week 12 = Dec 9–12.
 Updated 2026-11-09: Seasonal wording reworked for early December (Advent/thank-you cards; Saying Grace reframed as looking back on gratitude; early-December Lost Pines). Page count kept at 50; content otherwise unchanged.
 - For Week 12 planning: AO’s Optional Exam Week follows Week 12 (see calendar note). AO Term 2 puts Wind in the Willows in the literature slot (finished), so Term 2 needs a replacement literature read — ask Tb/Hallie.
+Updated 2026-11-28: Outbox `2026-11-30 Week 11 Plan.md` written, `status: ready`; nala sends Mon Nov 30 8:39 AM CT. Day pages verified Wed Dec 2 – Sat Dec 5.
+
+## Week 12 · Wed 9 Dec – Sat 12 Dec 2026 (the week before the Term 1 exam)
+AO Y2 Term 1 Week 12. PDF: `weeks/week-12/Week12-Form-IB.pdf` (49 pages). Built 2026-11-28 with `/workspace/pd-texts/build_week12.py` → `week12.html` → headless Chrome PDF (build script, extract script, page finder, style and html in `archive/week-12-2026-12-09/`). Ships Mon Dec 7 through the Outbox (Wren writes the note by 8:00 AM CT; nala sends at 8:39 AM CT).
+
+- Bible: Exodus 37–38 (Wed; read the main parts); Exodus 39:32–43 and 40 (Thu); Luke 22:39–46 (Sat) — ESV by reference only (physical Bible; never print verse text). Fri lighter (hymn). Awana Wed + Thu.
+- Copywork: de la Mare “Then” — ‘Two o’ the morning by the clock, / And the stars a-shining clear!’ (Peacock Pie, Constable 1924 p. 31). Optional Saturday prepared dictation from the same line.
+- Recitation: Genesis 1:1–2 ESV (reference only); also next week’s exam recitation.
+- History: Our Island Story ch. 32, Henry Plantagenet — The Story of the Conquest of Ireland (printed; Stokes pp. 152–154) · Hillyer CHOW “Tick-Tack-Toe; Three Kings in a Row” (Sat, from their copy; ch. 54 modern; first-edition number to be checked in their contents)
+- Tales: The Little Duke, ch. 6 second half (printed; Macmillan pp. 114–121; one sitting Thu; finishes ch. 6) · Grimm one tale by title (suggested: The Elves and the Shoemaker)
+- Geography: Tree in the Trail ch. 10 (catch-up; from their copy; not AO ch. 17–18)
+- Nature lore: Burgess Animal Book ch. 12, A Lumberman and Engineer (Paddy the Beaver; printed; Little, Brown 1920 pp. 99–111)
+- Literature: Understood Betsy ch. 11, “Understood Aunt Frances” (printed, the last chapter; three sittings Wed pm, Fri pm, Sat; Holt 1917 pp. 234–271; breaks at pp. 244 and 258) · Pilgrim’s Progress: the Cross, the Shining Ones, Simple, Sloth and Presumption (printed; Dent 1910 pp. 39–40) · Shakespeare: none
+- Math: Ray’s Lessons 37–40 · Grammar: Harvey’s, two sittings (Thu + Sat)
+- Riches: hymn *When Morning Gilds the Skies* and folk song *The Rising of the Moon* (carry over; words printed) · Rockwell *Triple Self-Portrait* (1960) · Bernstein *Symphonic Dances from West Side Story* (1957) · poem *Then*
+- Nature: Lost Pines mid-December (squirrel nests and mistletoe visible in bare trees, yaupon and possumhaw berries, cedar waxwings, sandhill cranes, frost, beaver sign) · Handicraft: Advent kindness chain (paper chain; one kind thing per link, Dec 12 to Christmas)
+- Exam prep (light): Friday Dec 11 review-narrations morning with a teacher prompt page; a teacher-only page previewing the optional AO Term 1 exam (Wed–Sat Dec 16–19) in plain terms. The exam itself is not built (planned with the Mon Dec 14 plan).
+- Preschool corner page for Tracy (informal only) · night-watchman game for the poem
+- No Cooper chapter assignment; no Wind in the Willows; no Term 2 literature book chosen (title still to come from Tb)
+- Buy-ahead: nothing for Weeks 13–15
+- Updated 2026-11-28: built and added to the dashboard as a built-ahead card (header unchanged: Thanksgiving week off, Week 11 next).
 
 ## Monthly check-up · October 2026 (Weeks 5–8) · Astoria
 PDF: `checkups/2026-10/Checkup-2026-10-Astoria.pdf` (10 pages). Drafted 2026-10-16; ships with the Week 9 Outbox send on Mon Nov 2 (no separate Outbox note). Applies Hallie’s September feedback: Bible asked by event, not chapter number; items not covered or needing missing materials pre-marked n/a (Roman numerals, compass); folk song pointed to a clearer recording. Rubric 0–3; no percentiles.
