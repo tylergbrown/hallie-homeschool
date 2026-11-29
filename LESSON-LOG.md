@@ -322,7 +322,7 @@ AO Y2 Term 1 Week 12. PDF: `weeks/week-12/Week12-Form-IB.pdf` (49 pages). Built 
 - Copywork: de la Mare “Then” — ‘Two o’ the morning by the clock, / And the stars a-shining clear!’ (Peacock Pie, Constable 1924 p. 31). Optional Saturday prepared dictation from the same line.
 - Recitation: Genesis 1:1–2 ESV (reference only); also next week’s exam recitation.
 - History: Our Island Story ch. 32, Henry Plantagenet — The Story of the Conquest of Ireland (printed; Stokes pp. 152–154) · Hillyer CHOW “Tick-Tack-Toe; Three Kings in a Row” (Sat, from their copy; ch. 54 modern; first-edition number to be checked in their contents)
-- Tales: The Little Duke, ch. 6 second half (printed; Macmillan pp. 114–121; one sitting Thu; finishes ch. 6) · Grimm one tale by title (suggested: The Elves and the Shoemaker)
+- Tales: The Little Duke, ch. 6 second half (printed; Macmillan pp. 114–121; one sitting Thu; finishes ch. 6) · Grimm one tale by title (suggested: The Star-Money; alternates Sweet Porridge, The Golden Key)
 - Geography: Tree in the Trail ch. 10 (catch-up; from their copy; not AO ch. 17–18)
 - Nature lore: Burgess Animal Book ch. 12, A Lumberman and Engineer (Paddy the Beaver; printed; Little, Brown 1920 pp. 99–111)
 - Literature: Understood Betsy ch. 11, “Understood Aunt Frances” (printed, the last chapter; three sittings Wed pm, Fri pm, Sat; Holt 1917 pp. 234–271; breaks at pp. 244 and 258) · Pilgrim’s Progress: the Cross, the Shining Ones, Simple, Sloth and Presumption (printed; Dent 1910 pp. 39–40) · Shakespeare: none
