@@ -314,6 +314,7 @@ Packet built 2026-11-02 (rebuilt to 52 pages 2026-11-16, with the new hymn and f
 Updated 2026-11-09: Seasonal wording reworked for early December (Advent/thank-you cards; Saying Grace reframed as looking back on gratitude; early-December Lost Pines). Page count kept at 50; content otherwise unchanged.
 - For Week 12 planning: AO’s Optional Exam Week follows Week 12 (see calendar note). AO Term 2 puts Wind in the Willows in the literature slot (finished), so Term 2 needs a replacement literature read — ask Tb/Hallie.
 Updated 2026-11-28: Outbox `2026-11-30 Week 11 Plan.md` written, `status: ready`; nala sends Mon Nov 30 8:39 AM CT. Day pages verified Wed Dec 2 – Sat Dec 5.
+Updated 2026-12-05: **SENT** Mon Nov 30 8:50 AM CT by nala (msg 17280135); Outbox is `status: sent`. **Taught Wed Dec 2 – Sat Dec 5** (wraps today). All planned lessons counted done by default as of this evening; no skips reported by Hallie (nala's Dec 4 weekly update asked; no reply).
 
 ## Week 12 · Wed 9 Dec – Sat 12 Dec 2026 (the week before the Term 1 exam)
 AO Y2 Term 1 Week 12. PDF: `weeks/week-12/Week12-Form-IB.pdf` (49 pages). Built 2026-11-28 with `/workspace/pd-texts/build_week12.py` → `week12.html` → headless Chrome PDF (build script, extract script, page finder, style and html in `archive/week-12-2026-12-09/`). Ships Mon Dec 7 through the Outbox (Wren writes the note by 8:00 AM CT; nala sends at 8:39 AM CT).
@@ -334,6 +335,7 @@ AO Y2 Term 1 Week 12. PDF: `weeks/week-12/Week12-Form-IB.pdf` (49 pages). Built 
 - No Cooper chapter assignment; no Wind in the Willows; no Term 2 literature book chosen (title still to come from Tb)
 - Buy-ahead: nothing for Weeks 13–15
 - Updated 2026-11-28: built and added to the dashboard as a built-ahead card (header unchanged: Thanksgiving week off, Week 11 next).
+Updated 2026-12-05: Outbox `2026-12-07 Week 12 Plan.md` written, `status: ready`; nala sends Mon Dec 7 8:39 AM CT. Day pages re-verified Wed Dec 9 – Sat Dec 12 (49 pages).
 
 ## Monthly check-up · October 2026 (Weeks 5–8) · Astoria
 PDF: `checkups/2026-10/Checkup-2026-10-Astoria.pdf` (10 pages). Drafted 2026-10-16; ships with the Week 9 Outbox send on Mon Nov 2 (no separate Outbox note). Applies Hallie’s September feedback: Bible asked by event, not chapter number; items not covered or needing missing materials pre-marked n/a (Roman numerals, compass); folk song pointed to a clearer recording. Rubric 0–3; no percentiles.
